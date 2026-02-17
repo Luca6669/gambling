@@ -1,5 +1,113 @@
-img{
-    width:300px ;
-    margin: auto 10px;
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
+body{
+    font-family:'Cinzel', serif;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:#ffd700;
+    
+    /* FONDO PRINCIPAL CON TU IMAGEN */
+    background:
+        linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)),
+        url("./ChatGPT\ Image\ 17\ feb\ 2026\,\ 08_41_11.png") no-repeat center center;
+    
+    background-size:cover;
+    background-attachment:fixed;
+}
+
+/* CONTENEDOR CENTRAL */
+div{
+    background:rgba(20, 10, 0, 0.9);
+    padding:50px;
+    width:450px;
+    border-radius:30px;
+    border:2px solid #d4af37;
+
+    /* sombra elegante dorada */
+    box-shadow:
+        0 10px 40px rgba(0,0,0,0.8),
+        0 0 25px rgba(255,215,0,0.4);
+
+    backdrop-filter: blur(6px);
+}
+
+/* TITULOS */
+h1,h2{
+    font-size:38px;
+    margin-bottom:25px;
+    font-weight:800;
+    text-shadow:
+        0 0 10px #ffd700,
+        0 0 20px #ffae00;
+}
+
+/* INPUTS */
+input{
+    width:90%;
+    padding:14px;
+    margin:12px 0;
+    border-radius:30px;
+    border:2px solid #b8860b;
+    background:#111;
+    color:#ffd700;
+    font-size:16px;
+    text-align:center;
+    transition:0.3s;
+}
+
+input:focus{
+    outline:none;
+    border-color:#ffd700;
+    box-shadow:0 0 15px #ffd700;
+}
+
+/* BOTONES */
+button{
+    width:200px;
+    padding:14px;
+    margin:12px 0;
+    border-radius:30px;
+    border:none;
+    font-weight:bold;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.4s;
+    
+    background:linear-gradient(45deg,#8b0000,#ffae00);
+    color:white;
+}
+
+button:hover{
+    transform:scale(1.08);
+    box-shadow:
+        0 0 15px #ffae00,
+        0 0 25px #ff0000;
+}
+
+/* IMAGEN PERFIL */
+img{
+    width:180px;
+    border-radius:50%;
+    margin-top:20px;
+    border:3px solid #d4af37;
+    box-shadow:0 0 20px rgba(255,215,0,0.6);
+}
+
+/* EFECTO BRILLO SUTIL */
+div::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    border-radius:30px;
+    pointer-events:none;
+    box-shadow: inset 0 0 40px rgba(255,215,0,0.15);
+}

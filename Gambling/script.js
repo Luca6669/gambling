@@ -5,8 +5,8 @@ const appSettings = {
     databaseURL: "https://samulucahandsomefortune-default-rtdb.europe-west1.firebasedatabase.app/"
 }
 
-const app = initializeApp(appSettings)
-const database = getDatabase(app)
-
-
-
+let b = document.getElementById("iniciaSessio");
+let i = document.getElementById("UsuariIniciar")
+b.addEventListener("click",function(){
+    window.location.href = "./iniciarSesion.html?usuari="+i.value
+})

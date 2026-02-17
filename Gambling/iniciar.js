@@ -5,18 +5,21 @@ const appSettings = {
     databaseURL: "https://samulucahandsomefortune-default-rtdb.europe-west1.firebasedatabase.app/"
 }
 
+const queryString = window.location.search;
+const urlParams = new URLSearchParams(queryString);
+const usuari = urlParams.get('usuari')
+
 const app = initializeApp(appSettings)
 const database = getDatabase(app)
 const UsuariRef = ref(database, "Usuaris")
+let InputUsuari = document.getElementById("NomUsuari")
 
 let contenidor = document.getElementById("mongo");
 
-function borrarPantalla(){
-    contenidor.innerHTML = ""
-}
+
 
 function addElement(e) {
-if(e[1].Usuari == "InputUsuari.value"){
+if(e[1].Usuari == usuari){
     console.log(e[1])
 
     let nom = document.createElement("h1");
@@ -33,7 +36,6 @@ if(e[1].Usuari == "InputUsuari.value"){
 }
 
 onValue(UsuariRef, function (snapshot) {
-    borrarPantalla();
     if (snapshot.exists()) {
         let resultats = Object.entries(snapshot.val())
 
